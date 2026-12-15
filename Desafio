@@ -1,0 +1,65 @@
+Entendendo o Desafio
+Agora é a sua hora de praticar, aprender fazendo e montar um segundo cérebro com IA: um caderno de anotações que estuda com você o tema que você escolher, a partir das fontes que você mesmo selecionou.
+
+Ferramenta do Desafio:
+https://notebook.google.com/
+
+Nas Aulas, o Expert Felipe Aguiar, o Felipão, usa o NotebookLM, do Google, que em julho de 2026 passou a se chamar Gemini Notebook. É o mesmo produto, com nome novo. Ele monta um especialista na metodologia de investimentos de Benjamin Graham. O tema do seu fica por sua conta.
+
+O Que Criar
+Um notebook especialista num tema que você quer aprender, alimentado por fontes confiáveis em mais de um formato, como vídeos do YouTube, artigos e PDFs. Ele responde com base nelas, mostra de onde tirou cada resposta e ainda gera materiais de estudo a partir do que leu.
+
+Como Fazer
+Não há repositório base. Você parte de um notebook vazio e segue o caminho do Expert, com o seu tema:
+
+1) Defina o objetivo. Antes de abrir a ferramenta, escreva num bloco de notas o tema e o que o seu segundo cérebro precisa saber;
+2) Separe as fontes. Liste no mesmo bloco os vídeos e os textos de sites que você conhece. Buscar os vídeos numa aba anônima evita que o algoritmo escolha por você;
+3) Crie o notebook. Adicione as fontes e uma diretriz, como "comporte-se como um especialista em...". 
+4) Use o Deep Research para achar mais fontes e importe só as que você conferiu;
+5) Converse com as fontes. Faça perguntas no chat e clique nas citações para ver de onde veio cada resposta;
+6) Gere os materiais. No Estúdio, peça mapa mental, slides, guia de estudos ou resumo em áudio, e baixe o que puder.
+O Deep Research ajuda, mas não substitui o seu critério. Quem decide se uma fonte merece entrar é você, como o Felipão lembra na última Aula.
+
+Ideias para Evoluir
+Adicionar fontes em outra língua e ver como as respostas mudam;
+Gerar um guia de estudos com quiz e glossário, e testar o que você aprendeu;
+Ouvir o resumo em áudio como um podcast para revisar o tema fora da tela;
+Comparar duas escolas de pensamento do mesmo tema, como o Expert faz com metodologias de investimento;
+Usar o notebook como roteirista de vídeos sobre o tema;
+Montar um segundo cérebro para a sua área de trabalho, como uma metodologia de vendas.
+Se você ainda está começando, tudo bem. Um notebook com poucas fontes, bem escolhidas e bem explicadas, vale mais que dezenas de fontes jogadas sem critério.
+
+Uma Ajuda durante o Caminho
+Se travar na escolha do tema ou das fontes, o DIO Agent ajuda a pensar:
+
+Quero montar no Gemini Notebook um segundo cérebro sobre
+[seu tema], com fontes confiáveis em vídeo e em texto.
+
+Me ajude a definir o objetivo em uma frase e a pensar em
+critérios para decidir se uma fonte merece entrar.
+
+Importante: não quero uma resposta pronta para copiar.
+Quero entender o processo e construir o meu.
+
+O Que Entregar
+Crie um repositório público no GitHub para documentar o seu segundo cérebro. No README.md, explique:
+
+O tema e o objetivo, na frase que você escreveu no começo;
+As fontes que entraram, e por que você confia nelas;
+A diretriz de comportamento que você deu ao notebook;
+As perguntas que você fez, o que ele respondeu e de quais fontes;
+O link do notebook compartilhado.
+Suba para o repositório os materiais que você baixou, como o mapa mental em PNG e os slides em PDF, e prints do chat com as citações. Evidência de que o notebook responde pelas fontes é o que mais pesa no portfólio.
+
+Antes de submeter, confira:
+
+Cada resposta citada no README mostra de qual fonte veio;
+O notebook abre pelo link, e nenhuma fonte tem dado pessoal ou material que você não pode compartilhar;
+Todo arquivo citado no README existe e tem conteúdo;
+O link enviado é o do repositório, não o do notebook;
+O repositório está na sua conta e público;
+O nome do repositório ficou legível, em minúsculas e sem acento.
+Resultado Esperado
+Ao final, você terá um especialista no tema que escolheu, apoiado só nas fontes que você selecionou. O repositório mostra um jeito de estudar que serve para qualquer assunto: escolher bem as fontes e usar a IA para organizar o que elas dizem.
+
+Bons estudos e bom projeto 🚀
